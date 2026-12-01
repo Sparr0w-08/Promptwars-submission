@@ -25,12 +25,12 @@ const INITIAL_MISSION: LoadedMissionState = {
   detections: SAMPLE_DETECTIONS,
   floodExtent: SAMPLE_FLOOD_EXTENT,
   recommendations: SAMPLE_RECOMMENDATIONS,
-  videoUrl: null,
+  videoUrl: '/data/mission.mp4',
   sources: {
-    detections: 'built_in_sample',
-    floodExtent: 'built_in_sample',
-    recommendations: 'built_in_sample',
-    video: 'synthetic_canvas',
+    detections: 'auto_loaded',
+    floodExtent: 'auto_loaded',
+    recommendations: 'auto_loaded',
+    video: 'auto_loaded',
   },
 };
 
@@ -43,6 +43,7 @@ export default function App() {
   const [quotaExceeded, setQuotaExceeded] = useState(false);
   const [showKeySettings, setShowKeySettings] = useState(false);
   const [showUploadModal, setShowUploadModal] = useState(false);
+  const [isHydrating, setIsHydrating] = useState(true);
 
   const [layers, setLayers] = useState<LayerVisibility>({
     sarFlood: true,
@@ -73,11 +74,15 @@ export default function App() {
   // Auto-load /data/* pipeline outputs on startup if present
   useEffect(() => {
     let cancelled = false;
-    loadInitialMissionData().then((loaded) => {
-      if (cancelled) return;
-      setMission(loaded);
-      setSelectedZoneId(loaded.recommendations.zones[0]?.zone_id ?? null);
-    });
+    loadInitialMissionData()
+      .then((loaded) => {
+        if (cancelled) return;
+        setMission(loaded);
+        setSelectedZoneId(loaded.recommendations.zones[0]?.zone_id ?? null);
+      })
+      .finally(() => {
+        if (!cancelled) setIsHydrating(false);
+      });
     return () => {
       cancelled = true;
     };
@@ -200,6 +205,7 @@ export default function App() {
       )}
 
       <TopBar
+        mission={mission}
         onOpenUpload={() => setShowUploadModal(true)}
         mapEngine={mapEngine}
         onToggleMapConfig={() => setShowKeySettings((prev) => !prev)}
@@ -207,7 +213,11 @@ export default function App() {
       />
 
       <main className="space-y-4">
-        <KpiHeader mission={mission} onOpenUpload={() => setShowUploadModal(true)} />
+        <KpiHeader
+          mission={mission}
+          onOpenUpload={() => setShowUploadModal(true)}
+          isHydrating={isHydrating}
+        />
 
         {/* Main Command Grid: Dominant Map + Right Split (UAV Video + Commander Q&A) */}
         <section className="mx-auto grid max-w-[1600px] grid-cols-1 gap-4 px-4 sm:px-6 lg:grid-cols-12">
@@ -257,6 +267,7 @@ export default function App() {
         </section>
 
         <DispatchTable
+          mission={mission}
           zones={mission.recommendations.zones}
           detections={mission.detections.features}
           selectedZoneId={selectedZoneId}

@@ -6,13 +6,19 @@ import { computeMissionKpis } from '../utils/missionLoader';
 interface KpiHeaderProps {
   mission: LoadedMissionState;
   onOpenUpload: () => void;
+  isHydrating?: boolean;
 }
 
-export const KpiHeader: React.FC<KpiHeaderProps> = ({ mission, onOpenUpload }) => {
+export const KpiHeader: React.FC<KpiHeaderProps> = ({
+  mission,
+  onOpenUpload,
+  isHydrating = false,
+}) => {
   const kpis = computeMissionKpis(mission);
   const meta = mission.recommendations.metadata;
 
   const isSampleData =
+    !isHydrating &&
     mission.sources.recommendations === 'built_in_sample' &&
     mission.sources.detections === 'built_in_sample' &&
     mission.sources.floodExtent === 'built_in_sample';

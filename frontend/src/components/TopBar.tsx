@@ -1,7 +1,16 @@
-import React from 'react';
-import { Upload, MapPin } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { Upload, MapPin, Download, ChevronDown } from 'lucide-react';
+import type { LoadedMissionState } from '../types/mission';
+import {
+  downloadDetectionsCsv,
+  downloadDetectionsGeoJson,
+  downloadDispatchCsv,
+  downloadDispatchJson,
+  downloadFloodExtentGeoJson,
+} from '../utils/exportDownloads';
 
 interface TopBarProps {
+  mission: LoadedMissionState;
   onOpenUpload: () => void;
   mapEngine: 'google' | 'leaflet';
   onToggleMapConfig: () => void;
@@ -9,11 +18,25 @@ interface TopBarProps {
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
+  mission,
   onOpenUpload,
   mapEngine,
   onToggleMapConfig,
   hasGoogleKey,
 }) => {
+  const [exportOpen, setExportOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const onDocClick = (e: MouseEvent) => {
+      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
+        setExportOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onDocClick);
+    return () => document.removeEventListener('mousedown', onDocClick);
+  }, []);
+
   return (
     <header className="sticky top-0 z-40 border-b border-slate-800/90 bg-[#0B111E]/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-6 px-4 py-3 sm:px-6">
@@ -56,8 +79,8 @@ export const TopBar: React.FC<TopBarProps> = ({
           </a>
         </nav>
 
-        {/* Zone 3: Primary action + Map Config */}
-        <div className="flex items-center gap-3 shrink-0">
+        {/* Zone 3: Map Config, Export Data, Upload */}
+        <div className="flex items-center gap-2.5 shrink-0">
           <button
             type="button"
             onClick={onToggleMapConfig}
@@ -68,6 +91,79 @@ export const TopBar: React.FC<TopBarProps> = ({
               {mapEngine === 'google' && hasGoogleKey ? 'Google Maps' : 'Leaflet Map'}
             </span>
           </button>
+
+          <div ref={menuRef} className="relative">
+            <button
+              type="button"
+              onClick={() => setExportOpen((prev) => !prev)}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-xs font-medium text-emerald-200 hover:bg-emerald-500/20 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <Download className="h-3.5 w-3.5 text-emerald-400" />
+              <span>Export Data</span>
+              <ChevronDown className="h-3 w-3 opacity-80" />
+            </button>
+
+            {exportOpen && (
+              <div className="absolute right-0 mt-2 w-56 rounded-lg border border-slate-700 bg-[#0F172A] p-1.5 shadow-2xl z-[1100]">
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadDetectionsGeoJson(mission);
+                    setExportOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-xs text-slate-200 hover:bg-slate-800 cursor-pointer"
+                >
+                  <span>Detections GeoJSON</span>
+                  <span className="font-mono text-[10px] text-slate-400">.geojson</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadDetectionsCsv(mission);
+                    setExportOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-xs text-slate-200 hover:bg-slate-800 cursor-pointer"
+                >
+                  <span>Detections CSV</span>
+                  <span className="font-mono text-[10px] text-slate-400">.csv</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadFloodExtentGeoJson(mission);
+                    setExportOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-xs text-slate-200 hover:bg-slate-800 cursor-pointer"
+                >
+                  <span>Flood Extent GeoJSON</span>
+                  <span className="font-mono text-[10px] text-slate-400">.geojson</span>
+                </button>
+                <div className="my-1 border-t border-slate-800" />
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadDispatchJson(mission);
+                    setExportOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-xs text-emerald-200 hover:bg-slate-800 cursor-pointer"
+                >
+                  <span>Dispatch Plan JSON</span>
+                  <span className="font-mono text-[10px] text-emerald-400">.json</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadDispatchCsv(mission);
+                    setExportOpen(false);
+                  }}
+                  className="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-xs text-emerald-200 hover:bg-slate-800 cursor-pointer"
+                >
+                  <span>Dispatch Queue CSV</span>
+                  <span className="font-mono text-[10px] text-emerald-400">.csv</span>
+                </button>
+              </div>
+            )}
+          </div>
 
           <button
             type="button"

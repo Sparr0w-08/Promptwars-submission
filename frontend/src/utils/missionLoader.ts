@@ -78,6 +78,29 @@ function geometryAreaKm2(
   return Number(total.toFixed(4));
 }
 
+function parseTimestampSeconds(raw: unknown, frameIndex?: unknown): number {
+  if (typeof raw === 'number' && Number.isFinite(raw)) {
+    return raw;
+  }
+  if (typeof raw === 'string') {
+    const asNum = Number(raw);
+    if (Number.isFinite(asNum)) return asNum;
+    const match = raw.trim().match(/^(\d{2}):(\d{2}):(\d{2})[,.](\d{3})$/);
+    if (match) {
+      const hh = Number(match[1]);
+      const mm = Number(match[2]);
+      const ss = Number(match[3]);
+      const ms = Number(match[4]);
+      return hh * 3600 + mm * 60 + ss + ms / 1000;
+    }
+  }
+  const fIdx = Number(frameIndex);
+  if (Number.isFinite(fIdx) && fIdx > 0) {
+    return Number((fIdx / 10).toFixed(1));
+  }
+  return 0;
+}
+
 export function normalizeDetectionsGeoJSON(raw: unknown): DetectionsGeoJSON {
   if (!raw || typeof raw !== 'object') {
     throw new Error('detections.geojson must be a valid JSON object.');
@@ -98,7 +121,10 @@ export function normalizeDetectionsGeoJSON(raw: unknown): DetectionsGeoJSON {
     const coords = toPointCoordinates(feat.geometry);
     if (!coords || Number.isNaN(coords[0]) || Number.isNaN(coords[1])) return;
     const props = feat.properties ?? {};
-    const timestamp = Number(props.timestamp_s ?? props.timestamp ?? props.t ?? 0);
+    const timestamp = parseTimestampSeconds(
+      props.timestamp_s ?? props.timestamp ?? props.t,
+      props.frame_index
+    );
     const rawGeoref = props.georef_error_m ?? props.error_m ?? props.georef_error;
     const parsedGeoref = rawGeoref !== undefined && rawGeoref !== null ? Number(rawGeoref) : NaN;
     const rawCount = props.count ?? props.people_count;
@@ -110,7 +136,9 @@ export function normalizeDetectionsGeoJSON(raw: unknown): DetectionsGeoJSON {
       geometry: { type: 'Point', coordinates: coords },
       properties: {
         id: String(props.id ?? feat.id ?? `det-${idx + 1}`),
-        class: normalizeCategory(props.class ?? props.label ?? props.category ?? props.type),
+        class: normalizeCategory(
+          props.object_class ?? props.class ?? props.label ?? props.category ?? props.type
+        ),
         count: Number.isFinite(parsedCount) && parsedCount > 0 ? parsedCount : undefined,
         confidence: Math.min(1, Math.max(0, Number(props.confidence ?? props.score ?? 1))),
         timestamp_s: Number.isFinite(timestamp) ? Math.max(0, Math.min(60, timestamp)) : 0,
@@ -164,7 +192,11 @@ export function normalizeFloodExtentGeoJSON(raw: unknown): FloodExtentGeoJSON {
         : 'high';
 
     const coords = feat.geometry.coordinates as number[][][] | number[][][][];
-    const explicitArea = props.area_km2 ?? props.area;
+    const explicitArea =
+      props.area_km2 ??
+      (props.area_m2 !== undefined && props.area_m2 !== null
+        ? Number(props.area_m2) / 1_000_000
+        : props.area);
     const parsedArea = explicitArea !== undefined && explicitArea !== null ? Number(explicitArea) : NaN;
     const areaKm2 = Number.isFinite(parsedArea)
       ? parsedArea

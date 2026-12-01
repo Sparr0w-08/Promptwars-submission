@@ -612,7 +612,7 @@ export const TacticalMapPanel: React.FC<TacticalMapPanelProps> = ({
     <section
       id="tactical-map"
       aria-label="Interactive Chennai Flood Tactical Map"
-      className="relative flex flex-col overflow-hidden rounded-lg border border-slate-800 bg-[#111827]"
+      className="relative z-0 isolate flex flex-col overflow-hidden rounded-lg border border-slate-800 bg-[#111827]"
     >
       {/* Top Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 px-4 py-2.5">
@@ -784,8 +784,8 @@ export const TacticalMapPanel: React.FC<TacticalMapPanelProps> = ({
         </div>
       )}
 
-      {/* Map Viewport (Explicit height required per CF2) */}
-      <div className="relative h-[460px] w-full bg-[#070B14] lg:h-[560px]">
+      {/* Map Viewport (Explicit height required per CF2, isolated stacking context so Leaflet panes stay below modals/tabs) */}
+      <div className="relative z-0 isolate h-[460px] w-full overflow-hidden bg-[#070B14] lg:h-[560px]">
         {canUseGoogle ? (
           <APIProvider
             apiKey={googleMapsKey}

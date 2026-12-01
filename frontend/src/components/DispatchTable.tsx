@@ -1,9 +1,11 @@
 import React, { useMemo, useState } from 'react';
-import { Search, RefreshCw, Navigation, Anchor, Truck, Users } from 'lucide-react';
-import type { AccessMode, DetectionFeature, PriorityZone } from '../types/mission';
+import { Search, RefreshCw, Navigation, Anchor, Truck, Users, Download } from 'lucide-react';
+import type { AccessMode, DetectionFeature, LoadedMissionState, PriorityZone } from '../types/mission';
 import { getPriorityColor } from '../utils/missionLoader';
+import { downloadDispatchCsv, downloadDispatchJson } from '../utils/exportDownloads';
 
 interface DispatchTableProps {
+  mission: LoadedMissionState;
   zones: PriorityZone[];
   detections: DetectionFeature[];
   selectedZoneId: string | null;
@@ -13,6 +15,7 @@ interface DispatchTableProps {
 }
 
 export const DispatchTable: React.FC<DispatchTableProps> = ({
+  mission,
   zones,
   detections,
   selectedZoneId,
@@ -107,6 +110,25 @@ export const DispatchTable: React.FC<DispatchTableProps> = ({
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => downloadDispatchJson(mission)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-[#0B111E] px-2.5 py-1.5 text-xs font-medium text-slate-200 hover:border-emerald-500/50 hover:text-emerald-200 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <Download className="h-3.5 w-3.5 text-emerald-400" />
+                <span>Dispatch JSON</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => downloadDispatchCsv(mission)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-[#0B111E] px-2.5 py-1.5 text-xs font-medium text-slate-200 hover:border-emerald-500/50 hover:text-emerald-200 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <Download className="h-3.5 w-3.5 text-emerald-400" />
+                <span>Dispatch CSV</span>
+              </button>
+            </div>
+
             {/* Segmented Access Mode Filter */}
             <div className="flex items-center gap-1 rounded-lg border border-slate-800 bg-[#0B111E] p-1">
               <button
