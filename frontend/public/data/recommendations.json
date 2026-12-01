@@ -1,0 +1,502 @@
+{
+  "report_id": "RPT-20261201-110357",
+  "generated_at": "2026-12-01T11:03:57.562482+05:30",
+  "aoi_name": "India",
+  "total_flood_area_m2": 1527604.97,
+  "zones_assessed": [
+    {
+      "zone_id": "89618c4e46bffff",
+      "name": "Zone 89618c4e46bffff",
+      "geometry": null,
+      "centroid": [
+        80.21822835534283,
+        12.967331819173932
+      ],
+      "flood_area_m2": 105332.5,
+      "flood_coverage_pct": 100.0,
+      "damage_severity": "high",
+      "damage_score": 0.535,
+      "affected_population": 1640,
+      "affected_buildings": 1,
+      "detected_people": 1,
+      "detected_vehicles": 0,
+      "critical_facilities": [
+        "Velachery Govt Hospital (hospital)",
+        "Pallikaranai Relief Camp (shelter)",
+        "Guindy Fire Station (fire_station)",
+        "Velachery Police Station (police)",
+        "Pallikaranai Govt School (school)",
+        "Velachery Community Clinic (clinic)"
+      ],
+      "road_accessibility": "accessible",
+      "accessible_routes": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "priority_score": 100.0,
+      "evidence": [
+        "h3_res=9",
+        "utm=EPSG:32644",
+        "flood_fraction=1.00",
+        "people_detected=1",
+        "flooded_buildings=1",
+        "gnss_constellation=NavIC+GPS"
+      ]
+    },
+    {
+      "zone_id": "89618c4e46fffff",
+      "name": "Zone 89618c4e46fffff",
+      "geometry": null,
+      "centroid": [
+        80.21510888803421,
+        12.966289762715936
+      ],
+      "flood_area_m2": 105332.5,
+      "flood_coverage_pct": 100.0,
+      "damage_severity": "moderate",
+      "damage_score": 0.475,
+      "affected_population": 680,
+      "affected_buildings": 0,
+      "detected_people": 1,
+      "detected_vehicles": 0,
+      "critical_facilities": [
+        "Velachery Govt Hospital (hospital)",
+        "Pallikaranai Relief Camp (shelter)",
+        "Velachery Police Station (police)",
+        "Pallikaranai Govt School (school)",
+        "Velachery Community Clinic (clinic)"
+      ],
+      "road_accessibility": "accessible",
+      "accessible_routes": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "priority_score": 100.0,
+      "evidence": [
+        "h3_res=9",
+        "utm=EPSG:32644",
+        "flood_fraction=1.00",
+        "people_detected=1",
+        "flooded_buildings=0",
+        "gnss_constellation=NavIC+GPS"
+      ]
+    },
+    {
+      "zone_id": "89618c4e6a3ffff",
+      "name": "Zone 89618c4e6a3ffff",
+      "geometry": null,
+      "centroid": [
+        80.22204945867357,
+        12.97161551547
+      ],
+      "flood_area_m2": 105332.5,
+      "flood_coverage_pct": 100.0,
+      "damage_severity": "moderate",
+      "damage_score": 0.45,
+      "affected_population": 540,
+      "affected_buildings": 0,
+      "detected_people": 0,
+      "detected_vehicles": 1,
+      "critical_facilities": [
+        "Velachery Govt Hospital (hospital)",
+        "Pallikaranai Relief Camp (shelter)",
+        "Guindy Fire Station (fire_station)",
+        "Velachery Police Station (police)",
+        "Pallikaranai Govt School (school)",
+        "Velachery Community Clinic (clinic)"
+      ],
+      "road_accessibility": "blocked",
+      "accessible_routes": [],
+      "priority_score": 100.0,
+      "evidence": [
+        "h3_res=9",
+        "utm=EPSG:32644",
+        "flood_fraction=1.00",
+        "people_detected=0",
+        "flooded_buildings=0",
+        "gnss_constellation=NavIC+GPS"
+      ]
+    },
+    {
+      "zone_id": "89618c4e6a7ffff",
+      "name": "Zone 89618c4e6a7ffff",
+      "geometry": null,
+      "centroid": [
+        80.21892982182865,
+        12.970573428864483
+      ],
+      "flood_area_m2": 105332.5,
+      "flood_coverage_pct": 100.0,
+      "damage_severity": "moderate",
+      "damage_score": 0.475,
+      "affected_population": 1640,
+      "affected_buildings": 0,
+      "detected_people": 1,
+      "detected_vehicles": 0,
+      "critical_facilities": [
+        "Velachery Govt Hospital (hospital)",
+        "Pallikaranai Relief Camp (shelter)",
+        "Guindy Fire Station (fire_station)",
+        "Velachery Police Station (police)",
+        "Pallikaranai Govt School (school)",
+        "Velachery Community Clinic (clinic)"
+      ],
+      "road_accessibility": "accessible",
+      "accessible_routes": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "priority_score": 100.0,
+      "evidence": [
+        "h3_res=9",
+        "utm=EPSG:32644",
+        "flood_fraction=1.00",
+        "people_detected=1",
+        "flooded_buildings=0",
+        "gnss_constellation=NavIC+GPS"
+      ]
+    },
+    {
+      "zone_id": "89618c4e6abffff",
+      "name": "Zone 89618c4e6abffff",
+      "geometry": null,
+      "centroid": [
+        80.22275100006686,
+        12.974857165783266
+      ],
+      "flood_area_m2": 35110.83,
+      "flood_coverage_pct": 33.33,
+      "damage_severity": "low",
+      "damage_score": 0.21,
+      "affected_population": 0,
+      "affected_buildings": 1,
+      "detected_people": 0,
+      "detected_vehicles": 0,
+      "critical_facilities": [
+        "Velachery Govt Hospital (hospital)",
+        "Pallikaranai Relief Camp (shelter)",
+        "Guindy Fire Station (fire_station)",
+        "Velachery Police Station (police)",
+        "Pallikaranai Govt School (school)",
+        "Velachery Community Clinic (clinic)"
+      ],
+      "road_accessibility": "accessible",
+      "accessible_routes": [
+        "Velachery Govt Hospital -> 1 -> 2"
+      ],
+      "priority_score": 67.67,
+      "evidence": [
+        "h3_res=9",
+        "utm=EPSG:32644",
+        "flood_fraction=0.33",
+        "people_detected=0",
+        "flooded_buildings=1",
+        "gnss_constellation=NavIC+GPS"
+      ]
+    }
+  ],
+  "available_resources": [
+    {
+      "pool_id": "NDRF-CHENNAI-01",
+      "name": "Chennai NDRF / TNSDMA 108 Staging Base",
+      "location": [
+        80.212,
+        12.9765
+      ],
+      "rescue_teams": 4,
+      "medical_teams": 0,
+      "boats": 5,
+      "ambulances": 4,
+      "drones": 0,
+      "food_kits": 0,
+      "water_liters": 0.0,
+      "medical_kits": 250,
+      "equipment": {
+        "ndrf_teams": 4,
+        "sdrf_teams": 3
+      },
+      "status": "available"
+    }
+  ],
+  "recommendations": [
+    {
+      "zone_id": "89618c4e46bffff",
+      "priority_rank": 1,
+      "urgency": "high",
+      "recommended_actions": [
+        "Dispatch ground convoy from Pallikaranai Relief Camp (ETA 0.0 min).",
+        "Allocate NDRF/SDRF resources: boats=1, ambulances=1, teams=1."
+      ],
+      "allocated_resources": {
+        "boats": 1,
+        "ambulances": 1,
+        "teams": 1
+      },
+      "source_pool_id": "NDRF-CHENNAI-01",
+      "recommended_route": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "estimated_eta_minutes": 0.0,
+      "rationale": "Priority rank 1 (high) for 89618c4e46bffff (score 100.0): 1 detected person(s), 1640 population at risk, 100.0% flood coverage, and 6 nearby critical facility/facilities. For NDMA/TNSDMA/NDRF response via road, deploy boats: 1, ambulances: 1, teams: 1.",
+      "confidence": 0.95
+    },
+    {
+      "zone_id": "89618c4e46fffff",
+      "priority_rank": 2,
+      "urgency": "medium",
+      "recommended_actions": [
+        "Dispatch ground convoy from Pallikaranai Relief Camp (ETA 0.0 min).",
+        "Allocate NDRF/SDRF resources: boats=1, ambulances=1, teams=1."
+      ],
+      "allocated_resources": {
+        "boats": 1,
+        "ambulances": 1,
+        "teams": 1
+      },
+      "source_pool_id": "NDRF-CHENNAI-01",
+      "recommended_route": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "estimated_eta_minutes": 0.0,
+      "rationale": "Priority rank 2 (medium) for 89618c4e46fffff (score 100.0): 1 detected person(s), 680 population at risk, 100.0% flood coverage, and 5 nearby critical facility/facilities. For NDMA/TNSDMA/NDRF response via road, deploy boats: 1, ambulances: 1, teams: 1.",
+      "confidence": 0.95
+    },
+    {
+      "zone_id": "89618c4e6a3ffff",
+      "priority_rank": 3,
+      "urgency": "medium",
+      "recommended_actions": [
+        "Deploy boat/air rescue (boat_or_air); road access blocked by flooding.",
+        "Allocate NDRF/SDRF resources: boats=2, teams=1."
+      ],
+      "allocated_resources": {
+        "boats": 2,
+        "teams": 1
+      },
+      "source_pool_id": "NDRF-CHENNAI-01",
+      "recommended_route": [],
+      "estimated_eta_minutes": null,
+      "rationale": "Priority rank 3 (medium) for 89618c4e6a3ffff (score 100.0): 0 detected person(s), 540 population at risk, 100.0% flood coverage, and 6 nearby critical facility/facilities. For NDMA/TNSDMA/NDRF response via boat_or_air, deploy boats: 2, teams: 1.",
+      "confidence": 0.85
+    },
+    {
+      "zone_id": "89618c4e6a7ffff",
+      "priority_rank": 4,
+      "urgency": "medium",
+      "recommended_actions": [
+        "Dispatch ground convoy from Pallikaranai Relief Camp (ETA 0.0 min).",
+        "Allocate NDRF/SDRF resources: boats=1, ambulances=1, teams=1."
+      ],
+      "allocated_resources": {
+        "boats": 1,
+        "ambulances": 1,
+        "teams": 1
+      },
+      "source_pool_id": "NDRF-CHENNAI-01",
+      "recommended_route": [
+        "Pallikaranai Relief Camp -> 4"
+      ],
+      "estimated_eta_minutes": 0.0,
+      "rationale": "Priority rank 4 (medium) for 89618c4e6a7ffff (score 100.0): 1 detected person(s), 1640 population at risk, 100.0% flood coverage, and 6 nearby critical facility/facilities. For NDMA/TNSDMA/NDRF response via road, deploy boats: 1, ambulances: 1, teams: 1.",
+      "confidence": 0.95
+    },
+    {
+      "zone_id": "89618c4e6abffff",
+      "priority_rank": 5,
+      "urgency": "low",
+      "recommended_actions": [
+        "Dispatch ground convoy from Velachery Govt Hospital (ETA 2.4 min)."
+      ],
+      "allocated_resources": {},
+      "source_pool_id": "NDRF-CHENNAI-01",
+      "recommended_route": [
+        "Velachery Govt Hospital -> 1 -> 2"
+      ],
+      "estimated_eta_minutes": 2.4,
+      "rationale": "Priority rank 5 (low) for 89618c4e6abffff (score 67.67): 0 detected person(s), 0 population at risk, 33.3% flood coverage, and 6 nearby critical facility/facilities. For NDMA/TNSDMA/NDRF response via road, deploy no remaining units.",
+      "confidence": 0.95
+    }
+  ],
+  "unmet_needs": [
+    "89618c4e6abffff: short 1 boat(s)",
+    "89618c4e6abffff: short 1 NDRF/SDRF team(s)"
+  ],
+  "summary": "Assessed 5 H3 res-9 zone(s) and generated 5 prioritized response plan(s).",
+  "metadata": {
+    "generated_at_ist": "2026-12-01T11:03:57.562482+05:30",
+    "timezone": "IST",
+    "zone_metrics": {
+      "89618c4e46bffff": {
+        "zone_id": "89618c4e46bffff",
+        "centroid": [
+          80.21822835534283,
+          12.967331819173932
+        ],
+        "utm_epsg": "EPSG:32644",
+        "people_detected": 1,
+        "vehicles_detected": 0,
+        "flooded_buildings": 1,
+        "flood_fraction": 1.0,
+        "population_at_risk": 1640,
+        "vulnerable_facilities": 6,
+        "facility_names": [
+          "Velachery Govt Hospital (hospital)",
+          "Pallikaranai Relief Camp (shelter)",
+          "Guindy Fire Station (fire_station)",
+          "Velachery Police Station (police)",
+          "Pallikaranai Govt School (school)",
+          "Velachery Community Clinic (clinic)"
+        ],
+        "gnss_constellation": "NavIC+GPS",
+        "assessed_at_ist": "2026-12-01T11:03:33.848059+05:30",
+        "raw_priority_score": 185.0,
+        "priority_score": 100.0,
+        "accessibility_score": 1.0,
+        "reachable_by_road": true,
+        "access_mode": "road",
+        "allocated_resources": {
+          "boats": 1,
+          "ambulances": 1,
+          "teams": 1
+        },
+        "route_distance_m": 0.0,
+        "estimated_eta_minutes": 0.0
+      },
+      "89618c4e46fffff": {
+        "zone_id": "89618c4e46fffff",
+        "centroid": [
+          80.21510888803421,
+          12.966289762715936
+        ],
+        "utm_epsg": "EPSG:32644",
+        "people_detected": 1,
+        "vehicles_detected": 0,
+        "flooded_buildings": 0,
+        "flood_fraction": 1.0,
+        "population_at_risk": 680,
+        "vulnerable_facilities": 5,
+        "facility_names": [
+          "Velachery Govt Hospital (hospital)",
+          "Pallikaranai Relief Camp (shelter)",
+          "Velachery Police Station (police)",
+          "Pallikaranai Govt School (school)",
+          "Velachery Community Clinic (clinic)"
+        ],
+        "gnss_constellation": "NavIC+GPS",
+        "assessed_at_ist": "2026-12-01T11:03:33.848059+05:30",
+        "raw_priority_score": 127.0,
+        "priority_score": 100.0,
+        "accessibility_score": 1.0,
+        "reachable_by_road": true,
+        "access_mode": "road",
+        "allocated_resources": {
+          "boats": 1,
+          "ambulances": 1,
+          "teams": 1
+        },
+        "route_distance_m": 0.0,
+        "estimated_eta_minutes": 0.0
+      },
+      "89618c4e6a3ffff": {
+        "zone_id": "89618c4e6a3ffff",
+        "centroid": [
+          80.22204945867357,
+          12.97161551547
+        ],
+        "utm_epsg": "EPSG:32644",
+        "people_detected": 0,
+        "vehicles_detected": 1,
+        "flooded_buildings": 0,
+        "flood_fraction": 1.0,
+        "population_at_risk": 540,
+        "vulnerable_facilities": 6,
+        "facility_names": [
+          "Velachery Govt Hospital (hospital)",
+          "Pallikaranai Relief Camp (shelter)",
+          "Guindy Fire Station (fire_station)",
+          "Velachery Police Station (police)",
+          "Pallikaranai Govt School (school)",
+          "Velachery Community Clinic (clinic)"
+        ],
+        "gnss_constellation": "NavIC+GPS",
+        "assessed_at_ist": "2026-12-01T11:03:33.848059+05:30",
+        "raw_priority_score": 118.0,
+        "priority_score": 100.0,
+        "accessibility_score": 0.0,
+        "reachable_by_road": false,
+        "access_mode": "boat_or_air",
+        "allocated_resources": {
+          "boats": 2,
+          "teams": 1
+        },
+        "route_distance_m": null,
+        "estimated_eta_minutes": null
+      },
+      "89618c4e6a7ffff": {
+        "zone_id": "89618c4e6a7ffff",
+        "centroid": [
+          80.21892982182865,
+          12.970573428864483
+        ],
+        "utm_epsg": "EPSG:32644",
+        "people_detected": 1,
+        "vehicles_detected": 0,
+        "flooded_buildings": 0,
+        "flood_fraction": 1.0,
+        "population_at_risk": 1640,
+        "vulnerable_facilities": 6,
+        "facility_names": [
+          "Velachery Govt Hospital (hospital)",
+          "Pallikaranai Relief Camp (shelter)",
+          "Guindy Fire Station (fire_station)",
+          "Velachery Police Station (police)",
+          "Pallikaranai Govt School (school)",
+          "Velachery Community Clinic (clinic)"
+        ],
+        "gnss_constellation": "NavIC+GPS",
+        "assessed_at_ist": "2026-12-01T11:03:33.848937+05:30",
+        "raw_priority_score": 185.0,
+        "priority_score": 100.0,
+        "accessibility_score": 1.0,
+        "reachable_by_road": true,
+        "access_mode": "road",
+        "allocated_resources": {
+          "boats": 1,
+          "ambulances": 1,
+          "teams": 1
+        },
+        "route_distance_m": 0.0,
+        "estimated_eta_minutes": 0.0
+      },
+      "89618c4e6abffff": {
+        "zone_id": "89618c4e6abffff",
+        "centroid": [
+          80.22275100006686,
+          12.974857165783266
+        ],
+        "utm_epsg": "EPSG:32644",
+        "people_detected": 0,
+        "vehicles_detected": 0,
+        "flooded_buildings": 1,
+        "flood_fraction": 0.3333,
+        "population_at_risk": 0,
+        "vulnerable_facilities": 6,
+        "facility_names": [
+          "Velachery Govt Hospital (hospital)",
+          "Pallikaranai Relief Camp (shelter)",
+          "Guindy Fire Station (fire_station)",
+          "Velachery Police Station (police)",
+          "Pallikaranai Govt School (school)",
+          "Velachery Community Clinic (clinic)"
+        ],
+        "gnss_constellation": "NavIC+GPS",
+        "assessed_at_ist": "2026-12-01T11:03:33.848937+05:30",
+        "raw_priority_score": 67.6655,
+        "priority_score": 67.67,
+        "accessibility_score": 1.0,
+        "reachable_by_road": true,
+        "access_mode": "road",
+        "allocated_resources": {},
+        "route_distance_m": 980.0,
+        "estimated_eta_minutes": 2.4
+      }
+    }
+  }
+}

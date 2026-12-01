@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+.env
+.env.local
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tif
+*.tiff

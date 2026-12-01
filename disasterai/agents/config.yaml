@@ -1,0 +1,42 @@
+# Indian Disaster Assessment & Emergency Response Defaults (NDMA / TNSDMA / NDRF)
+region:
+  country: "India"
+  timezone: "Asia/Kolkata"
+  timezone_label: "IST"
+  default_utm_epsg: "EPSG:32644"  # Auto-selected UTM Zone 44N for Chennai / East Coast
+  utm_zones:
+    zone_43n: "EPSG:32643"
+    zone_44n: "EPSG:32644"
+    zone_45n: "EPSG:32645"
+
+spatial:
+  h3_resolution: 9
+  facility_radius_m: 1500.0
+  population_radius_m: 500.0
+
+priority_weights:
+  w1_people_detected: 12.0
+  w2_population_at_risk: 0.05
+  w3_flood_fraction: 35.0
+  w4_vulnerable_facilities: 10.0
+  w5_accessibility: 8.0
+
+resources:
+  types:
+    - boats
+    - ambulances
+    - ndrf_teams
+    - sdrf_teams
+  per_zone_allocation:
+    boats_when_disconnected: 2
+    boats_when_flooded: 1
+    ambulances_per_high_zone: 1
+    ndrf_teams_per_critical_zone: 1
+
+explainer:
+  model: "gemini-3.8-flash"
+  agencies:
+    - "NDMA"
+    - "TNSDMA"
+    - "NDRF"
+  max_sentences: 3

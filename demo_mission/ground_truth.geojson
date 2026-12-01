@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gt_0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.216172,
+          12.96584
+        ]
+      },
+      "properties": {
+        "object_class": "person"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gt_1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21721052029798,
+          12.967095113164167
+        ]
+      },
+      "properties": {
+        "object_class": "person"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gt_2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21849547950258,
+          12.968787886835832
+        ]
+      },
+      "properties": {
+        "object_class": "flooded_building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gt_3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2195978056452,
+          12.970038267895628
+        ]
+      },
+      "properties": {
+        "object_class": "person"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gt_4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22086672734758,
+          12.971713259049578
+        ]
+      },
+      "properties": {
+        "object_class": "vehicle"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gt_5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22223514467716,
+          12.973409569858338
+        ]
+      },
+      "properties": {
+        "object_class": "flooded_building"
+      }
+    }
+  ]
+}

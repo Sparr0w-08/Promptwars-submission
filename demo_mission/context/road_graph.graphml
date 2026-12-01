@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="impassable" attr.type="boolean" />
+  <key id="d3" for="edge" attr.name="geometry" attr.type="string" />
+  <key id="d2" for="edge" attr.name="length" attr.type="double" />
+  <key id="d1" for="node" attr.name="y" attr.type="double" />
+  <key id="d0" for="node" attr.name="x" attr.type="double" />
+  <graph edgedefault="directed">
+    <node id="1">
+      <data key="d0">80.212</data>
+      <data key="d1">12.9765</data>
+    </node>
+    <node id="2">
+      <data key="d0">80.221</data>
+      <data key="d1">12.9765</data>
+    </node>
+    <node id="3">
+      <data key="d0">80.224</data>
+      <data key="d1">12.9775</data>
+    </node>
+    <node id="4">
+      <data key="d0">80.218</data>
+      <data key="d1">12.968</data>
+    </node>
+    <node id="5">
+      <data key="d0">80.222</data>
+      <data key="d1">12.9675</data>
+    </node>
+    <edge source="1" target="2" id="0">
+      <data key="d2">980.0</data>
+      <data key="d3">LINESTRING (80.212 12.9765, 80.221 12.9765)</data>
+      <data key="d4">False</data>
+    </edge>
+    <edge source="2" target="1" id="0">
+      <data key="d2">980.0</data>
+      <data key="d3">LINESTRING (80.221 12.9765, 80.212 12.9765)</data>
+      <data key="d4">False</data>
+    </edge>
+    <edge source="2" target="3" id="0">
+      <data key="d2">360.0</data>
+      <data key="d3">LINESTRING (80.221 12.9765, 80.224 12.9775)</data>
+      <data key="d4">False</data>
+    </edge>
+    <edge source="2" target="4" id="0">
+      <data key="d2">1050.0</data>
+      <data key="d3">LINESTRING (80.221 12.9765, 80.218 12.968)</data>
+      <data key="d4">True</data>
+    </edge>
+    <edge source="3" target="2" id="0">
+      <data key="d2">360.0</data>
+      <data key="d3">LINESTRING (80.224 12.9775, 80.221 12.9765)</data>
+      <data key="d4">False</data>
+    </edge>
+    <edge source="4" target="2" id="0">
+      <data key="d2">1050.0</data>
+      <data key="d3">LINESTRING (80.218 12.968, 80.221 12.9765)</data>
+      <data key="d4">True</data>
+    </edge>
+    <edge source="4" target="5" id="0">
+      <data key="d2">450.0</data>
+      <data key="d3">LINESTRING (80.218 12.968, 80.222 12.9675)</data>
+      <data key="d4">True</data>
+    </edge>
+    <edge source="5" target="4" id="0">
+      <data key="d2">450.0</data>
+      <data key="d3">LINESTRING (80.222 12.9675, 80.218 12.968)</data>
+      <data key="d4">True</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,13 @@
+{
+  "pool_id": "NDRF-CHENNAI-01",
+  "name": "Chennai NDRF / TNSDMA 108 Staging Base",
+  "location": [
+    80.212,
+    12.9765
+  ],
+  "boats": 5,
+  "ambulances": 4,
+  "ndrf_teams": 4,
+  "sdrf_teams": 3,
+  "medical_kits": 250
+}

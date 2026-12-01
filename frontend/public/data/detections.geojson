@@ -1,0 +1,149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "det_0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21618213999741,
+          12.965849881468126
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "confidence": 0.92,
+        "bbox": [
+          305,
+          165,
+          335,
+          195
+        ],
+        "timestamp": "00:00:01,000",
+        "frame_index": 11,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det_1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21722066034654,
+          12.967104994632292
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "confidence": 0.92,
+        "bbox": [
+          345,
+          185,
+          375,
+          215
+        ],
+        "timestamp": "00:00:02,500",
+        "frame_index": 26,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det_2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.21850561962013,
+          12.968797768303958
+        ]
+      },
+      "properties": {
+        "object_class": "flooded_building",
+        "confidence": 0.92,
+        "bbox": [
+          240,
+          130,
+          320,
+          190
+        ],
+        "timestamp": "00:00:04,500",
+        "frame_index": 46,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det_3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2196079458137,
+          12.970048149363754
+        ]
+      },
+      "properties": {
+        "object_class": "person",
+        "confidence": 0.92,
+        "bbox": [
+          395,
+          195,
+          425,
+          225
+        ],
+        "timestamp": "00:00:06,000",
+        "frame_index": 61,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det_4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22087686758438,
+          12.971723140517703
+        ]
+      },
+      "properties": {
+        "object_class": "vehicle",
+        "confidence": 0.92,
+        "bbox": [
+          280,
+          175,
+          320,
+          205
+        ],
+        "timestamp": "00:00:08,000",
+        "frame_index": 81,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "det_5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2222452849831,
+          12.973419451326464
+        ]
+      },
+      "properties": {
+        "object_class": "flooded_building",
+        "confidence": 0.92,
+        "bbox": [
+          300,
+          145,
+          380,
+          205
+        ],
+        "timestamp": "00:00:10,000",
+        "frame_index": 101,
+        "gnss_constellation": "NavIC+GPS"
+      }
+    }
+  ]
+}

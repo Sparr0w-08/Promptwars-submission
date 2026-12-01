@@ -1,0 +1,28 @@
+{
+  "target_error_m": 10.0,
+  "gps_only": {
+    "gnss_sigma_m": 5.0,
+    "sample_count": 6,
+    "mean_error_m": 5.828,
+    "median_error_m": 5.638,
+    "max_error_m": 11.715,
+    "target_error_m": 10.0,
+    "meets_target": true
+  },
+  "navic_gps": {
+    "constellation": "NavIC+GPS",
+    "irnss_satellites": 7,
+    "bands": [
+      "L5",
+      "S"
+    ],
+    "gnss_sigma_m": 1.8,
+    "sample_count": 6,
+    "mean_error_m": 1.784,
+    "median_error_m": 1.803,
+    "max_error_m": 2.216,
+    "target_error_m": 10.0,
+    "meets_target": true
+  },
+  "navic_improvement_pct": 69.39
+}

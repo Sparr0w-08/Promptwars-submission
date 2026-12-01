@@ -1,0 +1,6 @@
+{
+  "name": "ISRO DMSP — Chennai Flood Command",
+  "description": "Disaster Assessment & Response Command Dashboard for Chennai (Velachery / Pallikaranai) linked to ISRO's Disaster Management Support Programme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

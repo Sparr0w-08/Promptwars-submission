@@ -1,0 +1,13 @@
+{
+  "constellation": "NavIC+GPS",
+  "irnss_satellites": 7,
+  "gps_satellites": 9,
+  "bands": [
+    "L5",
+    "S"
+  ],
+  "ionospheric_correction": "L5+S dual-frequency ionospheric correction",
+  "navic_gnss_sigma_m": 1.8,
+  "gps_only_sigma_m": 5.0,
+  "target_utm_epsg": "EPSG:32644"
+}

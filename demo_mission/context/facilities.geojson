@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.212,
+          12.9765
+        ]
+      },
+      "properties": {
+        "name": "Velachery Govt Hospital",
+        "facility_type": "hospital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.218,
+          12.968
+        ]
+      },
+      "properties": {
+        "name": "Pallikaranai Relief Camp",
+        "facility_type": "shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224,
+          12.9775
+        ]
+      },
+      "properties": {
+        "name": "Guindy Fire Station",
+        "facility_type": "fire_station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.221,
+          12.975
+        ]
+      },
+      "properties": {
+        "name": "Velachery Police Station",
+        "facility_type": "police"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2165,
+          12.9715
+        ]
+      },
+      "properties": {
+        "name": "Pallikaranai Govt School",
+        "facility_type": "school"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.226,
+          12.965
+        ]
+      },
+      "properties": {
+        "name": "Velachery Community Clinic",
+        "facility_type": "clinic"
+      }
+    }
+  ]
+}

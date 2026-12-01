@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "offline_0",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.214,
+              12.9635
+            ],
+            [
+              80.2255,
+              12.9635
+            ],
+            [
+              80.2255,
+              12.9745
+            ],
+            [
+              80.214,
+              12.9745
+            ],
+            [
+              80.214,
+              12.9635
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "area_m2": 1527604.97,
+        "source": "offline_fallback",
+        "before_dates": [
+          "2023-11-01",
+          "2023-11-15"
+        ],
+        "after_dates": [
+          "2023-12-04",
+          "2023-12-10"
+        ],
+        "use_s2_ndwi": false
+      }
+    }
+  ],
+  "metadata": {
+    "mode": "offline",
+    "source": "offline_fallback",
+    "before_dates": [
+      "2023-11-01",
+      "2023-11-15"
+    ],
+    "after_dates": [
+      "2023-12-04",
+      "2023-12-10"
+    ],
+    "use_s2_ndwi": false,
+    "fallback_geojson": "demo_mission\\_raw_flood_mask.geojson"
+  }
+}

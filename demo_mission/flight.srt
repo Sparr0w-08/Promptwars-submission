@@ -1,0 +1,479 @@
+1
+00:00:00,000 --> 00:00:00,100
+[latitude: 12.965000] [longitude: 80.215500] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+2
+00:00:00,100 --> 00:00:00,200
+[latitude: 12.965084] [longitude: 80.215567] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+3
+00:00:00,200 --> 00:00:00,300
+[latitude: 12.965168] [longitude: 80.215634] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+4
+00:00:00,300 --> 00:00:00,400
+[latitude: 12.965252] [longitude: 80.215702] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+5
+00:00:00,400 --> 00:00:00,500
+[latitude: 12.965336] [longitude: 80.215769] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+6
+00:00:00,500 --> 00:00:00,600
+[latitude: 12.965420] [longitude: 80.215836] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+7
+00:00:00,600 --> 00:00:00,700
+[latitude: 12.965504] [longitude: 80.215903] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+8
+00:00:00,700 --> 00:00:00,800
+[latitude: 12.965588] [longitude: 80.215971] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+9
+00:00:00,800 --> 00:00:00,900
+[latitude: 12.965672] [longitude: 80.216038] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+10
+00:00:00,900 --> 00:00:01,000
+[latitude: 12.965756] [longitude: 80.216105] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+11
+00:00:01,000 --> 00:00:01,100
+[latitude: 12.965840] [longitude: 80.216172] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+12
+00:00:01,100 --> 00:00:01,200
+[latitude: 12.965924] [longitude: 80.216239] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+13
+00:00:01,200 --> 00:00:01,300
+[latitude: 12.966008] [longitude: 80.216307] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+14
+00:00:01,300 --> 00:00:01,400
+[latitude: 12.966092] [longitude: 80.216374] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+15
+00:00:01,400 --> 00:00:01,500
+[latitude: 12.966176] [longitude: 80.216441] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+16
+00:00:01,500 --> 00:00:01,600
+[latitude: 12.966261] [longitude: 80.216508] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+17
+00:00:01,600 --> 00:00:01,700
+[latitude: 12.966345] [longitude: 80.216576] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+18
+00:00:01,700 --> 00:00:01,800
+[latitude: 12.966429] [longitude: 80.216643] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+19
+00:00:01,800 --> 00:00:01,900
+[latitude: 12.966513] [longitude: 80.216710] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+20
+00:00:01,900 --> 00:00:02,000
+[latitude: 12.966597] [longitude: 80.216777] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+21
+00:00:02,000 --> 00:00:02,100
+[latitude: 12.966681] [longitude: 80.216845] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+22
+00:00:02,100 --> 00:00:02,200
+[latitude: 12.966765] [longitude: 80.216912] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+23
+00:00:02,200 --> 00:00:02,300
+[latitude: 12.966849] [longitude: 80.216979] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+24
+00:00:02,300 --> 00:00:02,400
+[latitude: 12.966933] [longitude: 80.217046] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+25
+00:00:02,400 --> 00:00:02,500
+[latitude: 12.967017] [longitude: 80.217113] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+26
+00:00:02,500 --> 00:00:02,600
+[latitude: 12.967101] [longitude: 80.217181] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+27
+00:00:02,600 --> 00:00:02,700
+[latitude: 12.967185] [longitude: 80.217248] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+28
+00:00:02,700 --> 00:00:02,800
+[latitude: 12.967269] [longitude: 80.217315] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+29
+00:00:02,800 --> 00:00:02,900
+[latitude: 12.967353] [longitude: 80.217382] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+30
+00:00:02,900 --> 00:00:03,000
+[latitude: 12.967437] [longitude: 80.217450] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+31
+00:00:03,000 --> 00:00:03,100
+[latitude: 12.967521] [longitude: 80.217517] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+32
+00:00:03,100 --> 00:00:03,200
+[latitude: 12.967605] [longitude: 80.217584] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+33
+00:00:03,200 --> 00:00:03,300
+[latitude: 12.967689] [longitude: 80.217651] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+34
+00:00:03,300 --> 00:00:03,400
+[latitude: 12.967773] [longitude: 80.217718] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+35
+00:00:03,400 --> 00:00:03,500
+[latitude: 12.967857] [longitude: 80.217786] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+36
+00:00:03,500 --> 00:00:03,600
+[latitude: 12.967941] [longitude: 80.217853] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+37
+00:00:03,600 --> 00:00:03,700
+[latitude: 12.968025] [longitude: 80.217920] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+38
+00:00:03,700 --> 00:00:03,800
+[latitude: 12.968109] [longitude: 80.217987] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+39
+00:00:03,800 --> 00:00:03,900
+[latitude: 12.968193] [longitude: 80.218055] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+40
+00:00:03,900 --> 00:00:04,000
+[latitude: 12.968277] [longitude: 80.218122] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+41
+00:00:04,000 --> 00:00:04,100
+[latitude: 12.968361] [longitude: 80.218189] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+42
+00:00:04,100 --> 00:00:04,200
+[latitude: 12.968445] [longitude: 80.218256] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+43
+00:00:04,200 --> 00:00:04,300
+[latitude: 12.968529] [longitude: 80.218324] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+44
+00:00:04,300 --> 00:00:04,400
+[latitude: 12.968613] [longitude: 80.218391] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+45
+00:00:04,400 --> 00:00:04,500
+[latitude: 12.968697] [longitude: 80.218458] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+46
+00:00:04,500 --> 00:00:04,600
+[latitude: 12.968782] [longitude: 80.218525] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+47
+00:00:04,600 --> 00:00:04,700
+[latitude: 12.968866] [longitude: 80.218592] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+48
+00:00:04,700 --> 00:00:04,800
+[latitude: 12.968950] [longitude: 80.218660] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+49
+00:00:04,800 --> 00:00:04,900
+[latitude: 12.969034] [longitude: 80.218727] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+50
+00:00:04,900 --> 00:00:05,000
+[latitude: 12.969118] [longitude: 80.218794] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+51
+00:00:05,000 --> 00:00:05,100
+[latitude: 12.969202] [longitude: 80.218861] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+52
+00:00:05,100 --> 00:00:05,200
+[latitude: 12.969286] [longitude: 80.218929] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+53
+00:00:05,200 --> 00:00:05,300
+[latitude: 12.969370] [longitude: 80.218996] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+54
+00:00:05,300 --> 00:00:05,400
+[latitude: 12.969454] [longitude: 80.219063] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+55
+00:00:05,400 --> 00:00:05,500
+[latitude: 12.969538] [longitude: 80.219130] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+56
+00:00:05,500 --> 00:00:05,600
+[latitude: 12.969622] [longitude: 80.219197] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+57
+00:00:05,600 --> 00:00:05,700
+[latitude: 12.969706] [longitude: 80.219265] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+58
+00:00:05,700 --> 00:00:05,800
+[latitude: 12.969790] [longitude: 80.219332] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+59
+00:00:05,800 --> 00:00:05,900
+[latitude: 12.969874] [longitude: 80.219399] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+60
+00:00:05,900 --> 00:00:06,000
+[latitude: 12.969958] [longitude: 80.219466] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+61
+00:00:06,000 --> 00:00:06,100
+[latitude: 12.970042] [longitude: 80.219534] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+62
+00:00:06,100 --> 00:00:06,200
+[latitude: 12.970126] [longitude: 80.219601] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+63
+00:00:06,200 --> 00:00:06,300
+[latitude: 12.970210] [longitude: 80.219668] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+64
+00:00:06,300 --> 00:00:06,400
+[latitude: 12.970294] [longitude: 80.219735] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+65
+00:00:06,400 --> 00:00:06,500
+[latitude: 12.970378] [longitude: 80.219803] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+66
+00:00:06,500 --> 00:00:06,600
+[latitude: 12.970462] [longitude: 80.219870] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+67
+00:00:06,600 --> 00:00:06,700
+[latitude: 12.970546] [longitude: 80.219937] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+68
+00:00:06,700 --> 00:00:06,800
+[latitude: 12.970630] [longitude: 80.220004] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+69
+00:00:06,800 --> 00:00:06,900
+[latitude: 12.970714] [longitude: 80.220071] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+70
+00:00:06,900 --> 00:00:07,000
+[latitude: 12.970798] [longitude: 80.220139] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+71
+00:00:07,000 --> 00:00:07,100
+[latitude: 12.970882] [longitude: 80.220206] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+72
+00:00:07,100 --> 00:00:07,200
+[latitude: 12.970966] [longitude: 80.220273] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+73
+00:00:07,200 --> 00:00:07,300
+[latitude: 12.971050] [longitude: 80.220340] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+74
+00:00:07,300 --> 00:00:07,400
+[latitude: 12.971134] [longitude: 80.220408] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+75
+00:00:07,400 --> 00:00:07,500
+[latitude: 12.971218] [longitude: 80.220475] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+76
+00:00:07,500 --> 00:00:07,600
+[latitude: 12.971303] [longitude: 80.220542] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+77
+00:00:07,600 --> 00:00:07,700
+[latitude: 12.971387] [longitude: 80.220609] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+78
+00:00:07,700 --> 00:00:07,800
+[latitude: 12.971471] [longitude: 80.220676] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+79
+00:00:07,800 --> 00:00:07,900
+[latitude: 12.971555] [longitude: 80.220744] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+80
+00:00:07,900 --> 00:00:08,000
+[latitude: 12.971639] [longitude: 80.220811] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+81
+00:00:08,000 --> 00:00:08,100
+[latitude: 12.971723] [longitude: 80.220878] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+82
+00:00:08,100 --> 00:00:08,200
+[latitude: 12.971807] [longitude: 80.220945] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+83
+00:00:08,200 --> 00:00:08,300
+[latitude: 12.971891] [longitude: 80.221013] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+84
+00:00:08,300 --> 00:00:08,400
+[latitude: 12.971975] [longitude: 80.221080] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+85
+00:00:08,400 --> 00:00:08,500
+[latitude: 12.972059] [longitude: 80.221147] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+86
+00:00:08,500 --> 00:00:08,600
+[latitude: 12.972143] [longitude: 80.221214] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+87
+00:00:08,600 --> 00:00:08,700
+[latitude: 12.972227] [longitude: 80.221282] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+88
+00:00:08,700 --> 00:00:08,800
+[latitude: 12.972311] [longitude: 80.221349] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+89
+00:00:08,800 --> 00:00:08,900
+[latitude: 12.972395] [longitude: 80.221416] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+90
+00:00:08,900 --> 00:00:09,000
+[latitude: 12.972479] [longitude: 80.221483] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+91
+00:00:09,000 --> 00:00:09,100
+[latitude: 12.972563] [longitude: 80.221550] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+92
+00:00:09,100 --> 00:00:09,200
+[latitude: 12.972647] [longitude: 80.221618] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+93
+00:00:09,200 --> 00:00:09,300
+[latitude: 12.972731] [longitude: 80.221685] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+94
+00:00:09,300 --> 00:00:09,400
+[latitude: 12.972815] [longitude: 80.221752] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+95
+00:00:09,400 --> 00:00:09,500
+[latitude: 12.972899] [longitude: 80.221819] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+96
+00:00:09,500 --> 00:00:09,600
+[latitude: 12.972983] [longitude: 80.221887] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+97
+00:00:09,600 --> 00:00:09,700
+[latitude: 12.973067] [longitude: 80.221954] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+98
+00:00:09,700 --> 00:00:09,800
+[latitude: 12.973151] [longitude: 80.222021] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+99
+00:00:09,800 --> 00:00:09,900
+[latitude: 12.973235] [longitude: 80.222088] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+100
+00:00:09,900 --> 00:00:10,000
+[latitude: 12.973319] [longitude: 80.222155] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+101
+00:00:10,000 --> 00:00:10,100
+[latitude: 12.973403] [longitude: 80.222223] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+102
+00:00:10,100 --> 00:00:10,200
+[latitude: 12.973487] [longitude: 80.222290] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+103
+00:00:10,200 --> 00:00:10,300
+[latitude: 12.973571] [longitude: 80.222357] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+104
+00:00:10,300 --> 00:00:10,400
+[latitude: 12.973655] [longitude: 80.222424] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+105
+00:00:10,400 --> 00:00:10,500
+[latitude: 12.973739] [longitude: 80.222492] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+106
+00:00:10,500 --> 00:00:10,600
+[latitude: 12.973824] [longitude: 80.222559] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+107
+00:00:10,600 --> 00:00:10,700
+[latitude: 12.973908] [longitude: 80.222626] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+108
+00:00:10,700 --> 00:00:10,800
+[latitude: 12.973992] [longitude: 80.222693] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+109
+00:00:10,800 --> 00:00:10,900
+[latitude: 12.974076] [longitude: 80.222761] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+110
+00:00:10,900 --> 00:00:11,000
+[latitude: 12.974160] [longitude: 80.222828] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+111
+00:00:11,000 --> 00:00:11,100
+[latitude: 12.974244] [longitude: 80.222895] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+112
+00:00:11,100 --> 00:00:11,200
+[latitude: 12.974328] [longitude: 80.222962] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+113
+00:00:11,200 --> 00:00:11,300
+[latitude: 12.974412] [longitude: 80.223029] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+114
+00:00:11,300 --> 00:00:11,400
+[latitude: 12.974496] [longitude: 80.223097] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+115
+00:00:11,400 --> 00:00:11,500
+[latitude: 12.974580] [longitude: 80.223164] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+116
+00:00:11,500 --> 00:00:11,600
+[latitude: 12.974664] [longitude: 80.223231] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+117
+00:00:11,600 --> 00:00:11,700
+[latitude: 12.974748] [longitude: 80.223298] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+118
+00:00:11,700 --> 00:00:11,800
+[latitude: 12.974832] [longitude: 80.223366] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+119
+00:00:11,800 --> 00:00:11,900
+[latitude: 12.974916] [longitude: 80.223433] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
+
+120
+00:00:11,900 --> 00:00:12,000
+[latitude: 12.975000] [longitude: 80.223500] [rel_alt: 85.000] [gb_yaw: 15.0] [gb_pitch: -88.0] [gb_roll: 0.0] [focal_len: 24.0]
